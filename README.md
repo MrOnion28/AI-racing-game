@@ -10,7 +10,8 @@ D/Right Arrow: turn right
 A/Left arrow: turn left
 [Play demo here](https://adorable-haupia-b8af29.netlify.app/)
 
-<img width="958" height="540" alt="image" src="https://github.com/user-attachments/assets/5cdbd17f-cf54-48f9-91c8-561c7b019689" />
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/0e816880-f392-4852-9000-476832318791" />
+
 <img width="959" height="487" alt="image" src="https://github.com/user-attachments/assets/1242703a-9cb6-418a-89d0-a158d74a7376" />
 
 # AI use
