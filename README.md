@@ -3,11 +3,8 @@ This is a Javascript code I wrote which creates a Neural Network and uses it to 
 
 # Running the game
 Running the game is very simple. Just press the link below.
-Controls:
-W/Up arrow: accelerate forwards
-S/Down arrow: brake/drive backwards
-D/Right Arrow: turn right
-A/Left arrow: turn left
+Controls: W/Up arrow: accelerate forwards, S/Down arrow: brake/drive backwards, D/Right Arrow: turn right, A/Left arrow: turn left
+
 [Play demo here](https://adorable-haupia-b8af29.netlify.app/)
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/0e816880-f392-4852-9000-476832318791" />
