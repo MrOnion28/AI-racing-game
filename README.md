@@ -3,6 +3,7 @@ This is a Javascript code I wrote which creates a Neural Network and uses it to 
 
 # Running the game
 Running the game is very simple. Just press the link below.
+
 Controls: 
 
 W/Up arrow: accelerate forwards
