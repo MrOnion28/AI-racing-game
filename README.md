@@ -19,4 +19,4 @@ A/Left arrow: turn left
 <img width="959" height="487" alt="image" src="https://github.com/user-attachments/assets/1242703a-9cb6-418a-89d0-a158d74a7376" />
 
 # AI use
-I did not use AI significantly to code my project, however I did use it to learn new mechanics and function in Javascript to help me code my project as well as asking it for how to do some things such as what inputs to use for the NeuralNetwork.
+I did use some AI to code my project however its was not significant, for example I used it to make my neuroevolution faster and more effective as well as asking it for how to do some things such as what inputs to use for the NeuralNetwork.
