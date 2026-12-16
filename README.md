@@ -1,5 +1,5 @@
 # AI-racing-game
-This is a Javascript code I wrote which creates a Neural Network and uses it to train an AI to race on a track like F1! It works by assigning weights and biases to the inputs provided. It then eliminates the Networks which perform badly and mutates (slightly changes) off of the ones which performed well. Each time the process repeats, it is called a new generation. It then repeats it for 30 generations. After that point it uses the best network and creates a car off of it to play against the human player. It also uses some help from already existing checkpoints.
+This is a Javascript code I wrote which creates a Neural Network and uses it to train an AI to race on a track like F1! It works by assigning weights and biases to the inputs provided. It then eliminates the Networks which perform badly and mutates (slightly changes) off of the ones which performed well. Each time the process repeats, it is called a new generation. It then repeats it for many generations. After that point it uses the best network and creates a car off of it to play against the human player. It also uses some help from already existing checkpoints.
 
 # Running the game
 Running the game is very simple. Just press the link below.
