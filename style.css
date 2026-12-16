@@ -1,0 +1,10 @@
+body {
+  padding: 10px;
+  color:black;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 16px;
+  background-color: blueviolet;
+}
+#info {
+    text-align: center;
+}
